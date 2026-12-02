@@ -27,4 +27,16 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
-*.swo 
+*.swo .env.*
+!.env.example
+node_modules/
+.venv/
+.next/
+DerivedData/
+Pods/
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.log
+*.blend1
